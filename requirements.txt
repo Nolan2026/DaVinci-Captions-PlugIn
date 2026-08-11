@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────────────────────────
+# Auto Captions Tool — Python Dependencies
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────
+
+# ── Audio extraction ──────────────────────────────────────────────
+ffmpeg-python>=0.2.0        # Python bindings for ffmpeg
+
+# ── Local ASR (faster-whisper) ────────────────────────────────────
+faster-whisper>=1.0.0       # CTranslate2-based Whisper — fast CPU/GPU inference
+
+# ── GPU support (optional but strongly recommended for large-v3) ──
+# Install the correct torch version for your CUDA version from:
+# https://pytorch.org/get-started/locally/
+# Example for CUDA 12.1:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu121
+# For CPU only:
+torch>=2.0.0                # needed for CUDA detection
+torchaudio>=2.0.0
+
+# ── Bhashini API backend ──────────────────────────────────────────
+requests>=2.31.0            # HTTP calls to Bhashini Dhruva API
+python-dotenv>=1.0.0        # Load .env credentials safely
+
+# ── Audio utilities ───────────────────────────────────────────────
+soundfile>=0.12.1           # Read WAV duration without ffprobe
+
+# ── UI ────────────────────────────────────────────────────────────
+# tkinter ships with Python on Windows — no extra install needed
+# If missing: reinstall Python from python.org with "tcl/tk" option checked
